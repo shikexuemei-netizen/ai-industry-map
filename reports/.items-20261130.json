@@ -1,0 +1,185 @@
+{
+  "generatedAt": "2026-11-30 10:33",
+  "windowStart": "2026-11-29 10:33",
+  "windowEnd": "2026-11-30 10:33",
+  "hours": 24,
+  "picked": [
+    "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+    "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+    "SpaceX denies that Starlink was used by Iranian military against U.S.",
+    "3年20倍，自动驾驶卡车开始收「复利」",
+    "机器人也有“三折叠”了！明年量产进家庭"
+  ],
+  "items": [
+    {
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "source": "TechCrunch",
+      "time": "11-30 08:00",
+      "time_inferred": false,
+      "score": 10
+    },
+    {
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "url": "https://www.qbitai.com/2026/11/513611.html",
+      "summary": "马斯克：亟需反内鬼机制",
+      "source": "量子位",
+      "time": "11-29 11:30",
+      "time_inferred": false,
+      "score": 9
+    },
+    {
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "source": "TechCrunch",
+      "time": "11-30 03:46",
+      "time_inferred": false,
+      "score": 4
+    },
+    {
+      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "url": "https://www.qbitai.com/2026/11/513789.html",
+      "summary": "原生货运物理AI",
+      "source": "量子位",
+      "time": "11-30 08:41",
+      "time_inferred": false,
+      "score": 3
+    },
+    {
+      "title": "机器人也有“三折叠”了！明年量产进家庭",
+      "url": "https://www.qbitai.com/2026/11/513654.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "11-29 12:53",
+      "time_inferred": false,
+      "score": 3
+    },
+    {
+      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "url": "https://www.qbitai.com/2026/11/513753.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "11-29 22:27",
+      "time_inferred": false,
+      "score": 2
+    },
+    {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "source": "TechCrunch",
+      "time": "11-30 05:29",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Is the newsletter business slowing down?",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "source": "TechCrunch",
+      "time": "11-30 04:20",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+      "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "source": "TechCrunch",
+      "time": "11-30 01:06",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "url": "https://www.qbitai.com/2026/11/513767.html",
+      "summary": "辍学并加入AI实验室",
+      "source": "量子位",
+      "time": "11-29 22:27",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "url": "https://www.qbitai.com/2026/11/513721.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "11-29 14:48",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "url": "https://www.qbitai.com/2026/11/513695.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "11-29 14:37",
+      "time_inferred": false,
+      "score": 0
+    }
+  ],
+  "sourceReport": [
+    {
+      "source": "量子位",
+      "status": "ok",
+      "reason": null,
+      "count": 7
+    },
+    {
+      "source": "量子位",
+      "status": "ok",
+      "reason": null,
+      "count": 0
+    },
+    {
+      "source": "机器之心",
+      "status": "skipped",
+      "reason": "返回反爬 HTML 页面，无新闻内容",
+      "count": 0
+    },
+    {
+      "source": "36氪AI",
+      "status": "skipped",
+      "reason": "返回反爬 HTML 页面，无新闻内容",
+      "count": 0
+    },
+    {
+      "source": "TechCrunch",
+      "status": "ok",
+      "reason": null,
+      "count": 5
+    },
+    {
+      "source": "ArsTechnica",
+      "status": "ok",
+      "reason": null,
+      "count": 0
+    },
+    {
+      "source": "AI News",
+      "status": "skipped",
+      "reason": "HTTP 502",
+      "count": 0
+    },
+    {
+      "source": "MIT Tech Review",
+      "status": "ok",
+      "reason": null,
+      "count": 0
+    },
+    {
+      "source": "VentureBeat",
+      "status": "skipped",
+      "reason": "HTTP 429 限流",
+      "count": 0
+    },
+    {
+      "source": "Product Hunt",
+      "status": "ok",
+      "reason": null,
+      "count": 0
+    }
+  ]
+}

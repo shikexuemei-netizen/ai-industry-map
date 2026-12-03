@@ -1,0 +1,338 @@
+{
+  "generatedAt": "2026-12-03 12:00",
+  "windowStart": "2026-12-02 12:00",
+  "windowEnd": "2026-12-03 12:00",
+  "hours": 24,
+  "picked": [
+    "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+    "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+    "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+    "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+    "AWS is making Anthropic Claude available on-premises for the first time"
+  ],
+  "items": [
+    {
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "summary": "万亿参数，2200 Token/s",
+      "source": "量子位",
+      "time": "12-02 14:22",
+      "time_inferred": false,
+      "score": 11
+    },
+    {
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "source": "TechCrunch",
+      "time": "12-03 04:46",
+      "time_inferred": false,
+      "score": 10
+    },
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+      "source": "TechCrunch",
+      "time": "12-02 22:00",
+      "time_inferred": false,
+      "score": 10
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "source": "TechCrunch",
+      "time": "12-03 00:55",
+      "time_inferred": false,
+      "score": 8
+    },
+    {
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+      "source": "TechCrunch",
+      "time": "12-02 22:35",
+      "time_inferred": false,
+      "score": 8
+    },
+    {
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+      "source": "TechCrunch",
+      "time": "12-03 05:42",
+      "time_inferred": false,
+      "score": 7
+    },
+    {
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "source": "ArsTechnica",
+      "time": "12-03 03:21",
+      "time_inferred": false,
+      "score": 6
+    },
+    {
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "source": "TechCrunch",
+      "time": "12-03 01:02",
+      "time_inferred": false,
+      "score": 6
+    },
+    {
+      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+      "source": "TechCrunch",
+      "time": "12-03 09:44",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+      "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+      "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
+      "source": "TechCrunch",
+      "time": "12-03 06:44",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "source": "TechCrunch",
+      "time": "12-02 21:01",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "url": "https://www.qbitai.com/2026/12/514400.html",
+      "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+      "source": "量子位",
+      "time": "12-02 14:04",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "summary": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia's chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that",
+      "source": "MIT Tech Review",
+      "time": "12-02 21:10",
+      "time_inferred": false,
+      "score": 4
+    },
+    {
+      "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
+      "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+      "summary": "Teens can now hail Waymo robotaxis in eight cities total.",
+      "source": "TechCrunch",
+      "time": "12-03 05:41",
+      "time_inferred": false,
+      "score": 3
+    },
+    {
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "url": "https://www.qbitai.com/2026/12/514522.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-02 23:00",
+      "time_inferred": false,
+      "score": 3
+    },
+    {
+      "title": "You can now hail a robotaxi through Uber in Las Vegas",
+      "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+      "summary": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
+      "source": "ArsTechnica",
+      "time": "12-02 21:00",
+      "time_inferred": false,
+      "score": 3
+    },
+    {
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "source": "TechCrunch",
+      "time": "12-03 10:10",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Our 24 favorite Michael Caine performances",
+      "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
+      "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
+      "source": "ArsTechnica",
+      "time": "12-03 05:59",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+      "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
+      "summary": "The EPA said all of its data also shows no evidence of lead deposition.",
+      "source": "ArsTechnica",
+      "time": "12-03 05:41",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "source": "TechCrunch",
+      "time": "12-03 03:29",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+      "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+      "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
+      "source": "TechCrunch",
+      "time": "12-03 03:08",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+      "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+      "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
+      "source": "TechCrunch",
+      "time": "12-03 01:00",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "source": "TechCrunch",
+      "time": "12-03 00:00",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Professor says West Point fired him for challenging climate science censorship",
+      "url": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
+      "summary": "His lawsuit claims the academy censored climate science and violated his speech rights.",
+      "source": "ArsTechnica",
+      "time": "12-02 22:01",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Do adults need a measles booster vaccine? It's complicated.",
+      "url": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
+      "summary": "The quick guide for protecting yourself against measles now that it's back",
+      "source": "ArsTechnica",
+      "time": "12-02 20:00",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+      "url": "https://www.qbitai.com/2026/12/514512.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-02 19:00",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look",
+      "source": "MIT Tech Review",
+      "time": "12-02 18:00",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+      "url": "https://www.qbitai.com/2026/12/514476.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-02 17:00",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+      "url": "https://www.qbitai.com/2026/12/514391.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-02 13:00",
+      "time_inferred": false,
+      "score": 0
+    }
+  ],
+  "sourceReport": [
+    {
+      "source": "量子位",
+      "status": "ok",
+      "reason": null,
+      "count": 2
+    },
+    {
+      "source": "量子位",
+      "status": "ok",
+      "reason": null,
+      "count": 4
+    },
+    {
+      "source": "机器之心",
+      "status": "skipped",
+      "reason": "返回反爬 HTML 页面，无新闻内容",
+      "count": 0
+    },
+    {
+      "source": "36氪AI",
+      "status": "skipped",
+      "reason": "返回反爬 HTML 页面，无新闻内容",
+      "count": 0
+    },
+    {
+      "source": "TechCrunch",
+      "status": "ok",
+      "reason": null,
+      "count": 15
+    },
+    {
+      "source": "ArsTechnica",
+      "status": "ok",
+      "reason": null,
+      "count": 6
+    },
+    {
+      "source": "AI News",
+      "status": "skipped",
+      "reason": "HTTP 502",
+      "count": 0
+    },
+    {
+      "source": "MIT Tech Review",
+      "status": "ok",
+      "reason": null,
+      "count": 2
+    },
+    {
+      "source": "VentureBeat",
+      "status": "skipped",
+      "reason": "HTTP 429 限流",
+      "count": 0
+    },
+    {
+      "source": "Product Hunt",
+      "status": "ok",
+      "reason": null,
+      "count": 0
+    }
+  ]
+}

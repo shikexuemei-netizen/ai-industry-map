@@ -1,0 +1,185 @@
+{
+  "generatedAt": "2026-12-06 10:29",
+  "windowStart": "2026-12-05 10:29",
+  "windowEnd": "2026-12-06 10:29",
+  "hours": 24,
+  "picked": [
+    "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+    "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "Claude预训练loss曲线公开！烧掉的算力远低预期",
+    "Claude之父：黄仁勋是个贪婪的人",
+    "Jensen Huang does not recall"
+  ],
+  "items": [
+    {
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "summary": "循环放进编码器，真的更有用吗？",
+      "source": "量子位",
+      "time": "12-05 17:22",
+      "time_inferred": false,
+      "score": 10
+    },
+    {
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "summary": "Anthropic公开历代Claude训练底牌",
+      "source": "量子位",
+      "time": "12-05 17:19",
+      "time_inferred": false,
+      "score": 10
+    },
+    {
+      "title": "Claude之父：黄仁勋是个贪婪的人",
+      "url": "https://www.qbitai.com/2026/12/515393.html",
+      "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+      "source": "量子位",
+      "time": "12-05 13:16",
+      "time_inferred": false,
+      "score": 10
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "source": "TechCrunch",
+      "time": "12-06 04:22",
+      "time_inferred": false,
+      "score": 8
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "source": "TechCrunch",
+      "time": "12-06 00:45",
+      "time_inferred": false,
+      "score": 8
+    },
+    {
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "url": "https://www.qbitai.com/2026/12/515519.html",
+      "summary": "1999年，Agent就得有记忆了",
+      "source": "量子位",
+      "time": "12-05 17:13",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+      "url": "https://www.qbitai.com/2026/12/515122.html",
+      "summary": "机器的身体可以被丢进火炉，但本事得留下来。",
+      "source": "量子位",
+      "time": "12-05 13:13",
+      "time_inferred": false,
+      "score": 3
+    },
+    {
+      "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
+      "url": "https://www.qbitai.com/2026/12/515109.html",
+      "summary": "AI解题就像直接抄答案",
+      "source": "量子位",
+      "time": "12-05 10:55",
+      "time_inferred": false,
+      "score": 3
+    },
+    {
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "source": "TechCrunch",
+      "time": "12-06 00:15",
+      "time_inferred": false,
+      "score": 2
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "source": "TechCrunch",
+      "time": "12-06 02:51",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "url": "https://www.qbitai.com/2026/12/515507.html",
+      "summary": "两条技术路线，寻找四维空间的反例",
+      "source": "量子位",
+      "time": "12-05 17:05",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "url": "https://www.qbitai.com/2026/12/515458.html",
+      "summary": "MiniCPM5-15B-A2.5B，了解一下~",
+      "source": "量子位",
+      "time": "12-05 15:43",
+      "time_inferred": false,
+      "score": 0
+    }
+  ],
+  "sourceReport": [
+    {
+      "source": "量子位",
+      "status": "ok",
+      "reason": null,
+      "count": 8
+    },
+    {
+      "source": "量子位",
+      "status": "ok",
+      "reason": null,
+      "count": 0
+    },
+    {
+      "source": "机器之心",
+      "status": "skipped",
+      "reason": "返回反爬 HTML 页面，无新闻内容",
+      "count": 0
+    },
+    {
+      "source": "36氪AI",
+      "status": "skipped",
+      "reason": "返回反爬 HTML 页面，无新闻内容",
+      "count": 0
+    },
+    {
+      "source": "TechCrunch",
+      "status": "ok",
+      "reason": null,
+      "count": 4
+    },
+    {
+      "source": "ArsTechnica",
+      "status": "ok",
+      "reason": null,
+      "count": 0
+    },
+    {
+      "source": "AI News",
+      "status": "skipped",
+      "reason": "HTTP 502",
+      "count": 0
+    },
+    {
+      "source": "MIT Tech Review",
+      "status": "ok",
+      "reason": null,
+      "count": 0
+    },
+    {
+      "source": "VentureBeat",
+      "status": "skipped",
+      "reason": "HTTP 429 限流",
+      "count": 0
+    },
+    {
+      "source": "Product Hunt",
+      "status": "ok",
+      "reason": null,
+      "count": 0
+    }
+  ]
+}

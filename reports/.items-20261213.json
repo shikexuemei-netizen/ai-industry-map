@@ -1,0 +1,122 @@
+{
+  "generatedAt": "2026-12-13 11:13",
+  "windowStart": "2026-12-12 11:13",
+  "windowEnd": "2026-12-13 11:13",
+  "hours": 24,
+  "picked": [
+    "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+    "Google may have paused its work with data labeling startup Mercor",
+    "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "OpenAI reportedly sees major revenue slowdown",
+    "听懂，正在成为端侧智能的“第一瓶颈”"
+  ],
+  "items": [
+    {
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "summary": "机器人必须及时应对变化",
+      "source": "量子位",
+      "time": "12-12 12:21",
+      "time_inferred": false,
+      "score": 9
+    },
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "source": "TechCrunch",
+      "time": "12-13 04:50",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "source": "TechCrunch",
+      "time": "12-13 02:00",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "source": "TechCrunch",
+      "time": "12-13 01:27",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-12 12:13",
+      "time_inferred": false,
+      "score": 0
+    }
+  ],
+  "sourceReport": [
+    {
+      "source": "量子位",
+      "status": "ok",
+      "reason": null,
+      "count": 1
+    },
+    {
+      "source": "量子位",
+      "status": "ok",
+      "reason": null,
+      "count": 1
+    },
+    {
+      "source": "机器之心",
+      "status": "skipped",
+      "reason": "返回反爬 HTML 页面，无新闻内容",
+      "count": 0
+    },
+    {
+      "source": "36氪AI",
+      "status": "skipped",
+      "reason": "返回反爬 HTML 页面，无新闻内容",
+      "count": 0
+    },
+    {
+      "source": "TechCrunch",
+      "status": "ok",
+      "reason": null,
+      "count": 3
+    },
+    {
+      "source": "ArsTechnica",
+      "status": "ok",
+      "reason": null,
+      "count": 0
+    },
+    {
+      "source": "AI News",
+      "status": "skipped",
+      "reason": "HTTP 502",
+      "count": 0
+    },
+    {
+      "source": "MIT Tech Review",
+      "status": "ok",
+      "reason": null,
+      "count": 0
+    },
+    {
+      "source": "VentureBeat",
+      "status": "skipped",
+      "reason": "HTTP 429 限流",
+      "count": 0
+    },
+    {
+      "source": "Product Hunt",
+      "status": "ok",
+      "reason": null,
+      "count": 0
+    }
+  ]
+}

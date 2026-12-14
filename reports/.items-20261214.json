@@ -1,0 +1,194 @@
+{
+  "generatedAt": "2026-12-14 11:06",
+  "windowStart": "2026-12-13 11:06",
+  "windowEnd": "2026-12-14 11:06",
+  "hours": 24,
+  "picked": [
+    "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+    "Claude users’ biggest request is AI safety",
+    "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+    "2026年度AI十大趋势发布｜量子位智库",
+    "OpenAI好大的瓜，奥特曼又要失位CEO了…"
+  ],
+  "items": [
+    {
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+      "url": "https://www.qbitai.com/2026/12/516739.html",
+      "summary": "奥特曼：OpenAI彻底回来了",
+      "source": "量子位",
+      "time": "12-13 11:52",
+      "time_inferred": false,
+      "score": 11
+    },
+    {
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516849.html",
+      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+      "source": "量子位",
+      "time": "12-13 14:52",
+      "time_inferred": false,
+      "score": 10
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "source": "TechCrunch",
+      "time": "12-14 03:33",
+      "time_inferred": false,
+      "score": 6
+    },
+    {
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "url": "https://www.qbitai.com/2026/12/516918.html",
+      "summary": "如何组织智能成为关键命题",
+      "source": "量子位",
+      "time": "12-13 22:40",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "OpenAI好大的瓜，奥特曼又要失位CEO了…",
+      "url": "https://www.qbitai.com/2026/12/516972.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-14 10:06",
+      "time_inferred": false,
+      "score": 4
+    },
+    {
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516805.html",
+      "summary": "量子计算将以“双指数规律”增长",
+      "source": "量子位",
+      "time": "12-13 22:35",
+      "time_inferred": false,
+      "score": 4
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "source": "TechCrunch",
+      "time": "12-13 23:00",
+      "time_inferred": false,
+      "score": 3
+    },
+    {
+      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "url": "https://www.qbitai.com/2026/12/516751.html",
+      "summary": "数学家已验证",
+      "source": "量子位",
+      "time": "12-13 11:54",
+      "time_inferred": false,
+      "score": 3
+    },
+    {
+      "title": "百度集团副总裁王颖：从个人到组织，迈向超级智能｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516965.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-14 10:06",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "source": "TechCrunch",
+      "time": "12-14 01:05",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "source": "TechCrunch",
+      "time": "12-14 00:00",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "OpenAI证明π与e代数独立，只用21页",
+      "url": "https://www.qbitai.com/2026/12/516837.html",
+      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+      "source": "量子位",
+      "time": "12-13 14:30",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516815.html",
+      "summary": "“AI时代的奈飞正在冉冉升起”",
+      "source": "量子位",
+      "time": "12-13 12:00",
+      "time_inferred": false,
+      "score": 0
+    }
+  ],
+  "sourceReport": [
+    {
+      "source": "量子位",
+      "status": "ok",
+      "reason": null,
+      "count": 7
+    },
+    {
+      "source": "量子位",
+      "status": "ok",
+      "reason": null,
+      "count": 2
+    },
+    {
+      "source": "机器之心",
+      "status": "skipped",
+      "reason": "返回反爬 HTML 页面，无新闻内容",
+      "count": 0
+    },
+    {
+      "source": "36氪AI",
+      "status": "skipped",
+      "reason": "返回反爬 HTML 页面，无新闻内容",
+      "count": 0
+    },
+    {
+      "source": "TechCrunch",
+      "status": "ok",
+      "reason": null,
+      "count": 4
+    },
+    {
+      "source": "ArsTechnica",
+      "status": "ok",
+      "reason": null,
+      "count": 0
+    },
+    {
+      "source": "AI News",
+      "status": "skipped",
+      "reason": "HTTP 502",
+      "count": 0
+    },
+    {
+      "source": "MIT Tech Review",
+      "status": "ok",
+      "reason": null,
+      "count": 0
+    },
+    {
+      "source": "VentureBeat",
+      "status": "skipped",
+      "reason": "HTTP 429 限流",
+      "count": 0
+    },
+    {
+      "source": "Product Hunt",
+      "status": "ok",
+      "reason": null,
+      "count": 0
+    }
+  ]
+}

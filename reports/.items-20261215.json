@@ -1,0 +1,356 @@
+{
+  "generatedAt": "2026-12-15 11:07",
+  "windowStart": "2026-12-14 11:07",
+  "windowEnd": "2026-12-15 11:07",
+  "hours": 24,
+  "picked": [
+    "ChatGPT负责人离职OpenAI，被曝转投Anthropic",
+    "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+    "The free Gemini Agent begins rolling out in Gemini app today",
+    "The Download: AI clones of doctors and not-quite-breakthroughs",
+    "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内"
+  ],
+  "items": [
+    {
+      "title": "ChatGPT负责人离职OpenAI，被曝转投Anthropic",
+      "url": "https://www.qbitai.com/2026/12/517003.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-14 14:07",
+      "time_inferred": false,
+      "score": 10
+    },
+    {
+      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "url": "https://www.qbitai.com/2026/12/516148.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-15 12:00",
+      "time_inferred": false,
+      "score": 9
+    },
+    {
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+      "source": "TechCrunch",
+      "time": "12-15 09:06",
+      "time_inferred": false,
+      "score": 9
+    },
+    {
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "source": "TechCrunch",
+      "time": "12-15 04:41",
+      "time_inferred": false,
+      "score": 9
+    },
+    {
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "source": "TechCrunch",
+      "time": "12-15 01:00",
+      "time_inferred": false,
+      "score": 9
+    },
+    {
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+      "source": "ArsTechnica",
+      "time": "12-15 01:00",
+      "time_inferred": false,
+      "score": 8
+    },
+    {
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "source": "TechCrunch",
+      "time": "12-15 01:00",
+      "time_inferred": false,
+      "score": 8
+    },
+    {
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "source": "TechCrunch",
+      "time": "12-15 03:20",
+      "time_inferred": false,
+      "score": 7
+    },
+    {
+      "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
+      "url": "https://www.qbitai.com/2026/12/517110.html",
+      "summary": "告别Session牢笼",
+      "source": "量子位",
+      "time": "12-14 14:40",
+      "time_inferred": false,
+      "score": 7
+    },
+    {
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "source": "ArsTechnica",
+      "time": "12-14 20:00",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "赛力斯发布物理AI品牌AIROB：让智能以更多形态与人同行",
+      "url": "https://www.qbitai.com/2026/12/517019.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-14 14:07",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517135.html",
+      "summary": "Infra要从GPU Maxxing转向Token Maxxing",
+      "source": "量子位",
+      "time": "12-14 15:10",
+      "time_inferred": false,
+      "score": 4
+    },
+    {
+      "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "summary": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.",
+      "source": "TechCrunch",
+      "time": "12-15 00:38",
+      "time_inferred": false,
+      "score": 3
+    },
+    {
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "summary": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is",
+      "source": "MIT Tech Review",
+      "time": "12-14 21:10",
+      "time_inferred": false,
+      "score": 3
+    },
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors",
+      "source": "MIT Tech Review",
+      "time": "12-14 18:00",
+      "time_inferred": false,
+      "score": 3
+    },
+    {
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "source": "TechCrunch",
+      "time": "12-15 08:46",
+      "time_inferred": false,
+      "score": 2
+    },
+    {
+      "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517036.html",
+      "summary": "让Agent主动适应人的习惯",
+      "source": "量子位",
+      "time": "12-14 12:51",
+      "time_inferred": false,
+      "score": 2
+    },
+    {
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-15 12:00",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
+      "url": "https://www.qbitai.com/2026/12/517263.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-15 11:06",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+      "source": "TechCrunch",
+      "time": "12-15 07:13",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+      "summary": "\"The booster is meant to land with tiny residuals.\"",
+      "source": "ArsTechnica",
+      "time": "12-15 05:28",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+      "summary": "Tooling and permissions issues led to a delay in automated recovery.",
+      "source": "ArsTechnica",
+      "time": "12-15 03:47",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "source": "TechCrunch",
+      "time": "12-15 03:38",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "source": "TechCrunch",
+      "time": "12-15 03:32",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+      "source": "TechCrunch",
+      "time": "12-15 03:13",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was",
+      "source": "MIT Tech Review",
+      "time": "12-15 02:07",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
+      "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
+      "summary": "Microsoft says it has fixed an issue that \"incorrectly suspended\" many players.",
+      "source": "ArsTechnica",
+      "time": "12-15 01:55",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "summary": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
+      "source": "TechCrunch",
+      "time": "12-15 01:49",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "url": "https://www.qbitai.com/2026/12/517224.html",
+      "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+      "source": "量子位",
+      "time": "12-14 15:38",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517194.html",
+      "summary": "“智效比”是模型落地的关键",
+      "source": "量子位",
+      "time": "12-14 15:28",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "工业AI好不好用，关键看能不能改变生产结果｜第六镜科技刘闯@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516984.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-14 13:07",
+      "time_inferred": false,
+      "score": 0
+    }
+  ],
+  "sourceReport": [
+    {
+      "source": "量子位",
+      "status": "ok",
+      "reason": null,
+      "count": 5
+    },
+    {
+      "source": "量子位",
+      "status": "ok",
+      "reason": null,
+      "count": 6
+    },
+    {
+      "source": "机器之心",
+      "status": "skipped",
+      "reason": "返回反爬 HTML 页面，无新闻内容",
+      "count": 0
+    },
+    {
+      "source": "36氪AI",
+      "status": "skipped",
+      "reason": "返回反爬 HTML 页面，无新闻内容",
+      "count": 0
+    },
+    {
+      "source": "TechCrunch",
+      "status": "ok",
+      "reason": null,
+      "count": 12
+    },
+    {
+      "source": "ArsTechnica",
+      "status": "ok",
+      "reason": null,
+      "count": 5
+    },
+    {
+      "source": "AI News",
+      "status": "skipped",
+      "reason": "HTTP 502",
+      "count": 0
+    },
+    {
+      "source": "MIT Tech Review",
+      "status": "ok",
+      "reason": null,
+      "count": 3
+    },
+    {
+      "source": "VentureBeat",
+      "status": "skipped",
+      "reason": "HTTP 429 限流",
+      "count": 0
+    },
+    {
+      "source": "Product Hunt",
+      "status": "ok",
+      "reason": null,
+      "count": 0
+    }
+  ]
+}

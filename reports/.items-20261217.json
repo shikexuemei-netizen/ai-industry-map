@@ -1,0 +1,374 @@
+{
+  "generatedAt": "2026-12-17 15:29",
+  "windowStart": "2026-12-16 15:29",
+  "windowEnd": "2026-12-17 15:29",
+  "hours": 24,
+  "picked": [
+    "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
+    "Google launches Titanium, its first dedicated frontier cyber model",
+    "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+    "The Download: The internet’s bot takeover and introducing AI @ Work",
+    "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！"
+  ],
+  "items": [
+    {
+      "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
+      "url": "https://www.qbitai.com/2026/12/517636.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-17 09:29",
+      "time_inferred": false,
+      "score": 9
+    },
+    {
+      "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+      "url": "https://www.qbitai.com/2026/12/517693.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-17 15:27",
+      "time_inferred": false,
+      "score": 8
+    },
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "source": "TechCrunch",
+      "time": "12-17 06:01",
+      "time_inferred": false,
+      "score": 8
+    },
+    {
+      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+      "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+      "source": "TechCrunch",
+      "time": "12-17 04:40",
+      "time_inferred": false,
+      "score": 8
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "source": "TechCrunch",
+      "time": "12-17 04:40",
+      "time_inferred": false,
+      "score": 8
+    },
+    {
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "source": "TechCrunch",
+      "time": "12-17 03:13",
+      "time_inferred": false,
+      "score": 7
+    },
+    {
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "source": "TechCrunch",
+      "time": "12-17 02:00",
+      "time_inferred": false,
+      "score": 7
+    },
+    {
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "source": "ArsTechnica",
+      "time": "12-16 20:15",
+      "time_inferred": false,
+      "score": 6
+    },
+    {
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "source": "TechCrunch",
+      "time": "12-16 23:54",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "summary": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because",
+      "source": "MIT Tech Review",
+      "time": "12-16 22:10",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "Introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having",
+      "source": "MIT Tech Review",
+      "time": "12-16 18:00",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "url": "https://www.qbitai.com/2026/12/517527.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-16 17:29",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "url": "https://www.qbitai.com/2026/12/517531.html",
+      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+      "source": "量子位",
+      "time": "12-16 15:33",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+      "source": "ArsTechnica",
+      "time": "12-16 23:14",
+      "time_inferred": false,
+      "score": 4
+    },
+    {
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "url": "https://www.qbitai.com/2026/12/517567.html",
+      "summary": "用上了5年前的芯片",
+      "source": "量子位",
+      "time": "12-16 18:43",
+      "time_inferred": false,
+      "score": 4
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "source": "TechCrunch",
+      "time": "12-17 08:21",
+      "time_inferred": false,
+      "score": 3
+    },
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "source": "TechCrunch",
+      "time": "12-17 12:53",
+      "time_inferred": false,
+      "score": 2
+    },
+    {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "source": "TechCrunch",
+      "time": "12-17 09:09",
+      "time_inferred": false,
+      "score": 2
+    },
+    {
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+      "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+      "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+      "source": "TechCrunch",
+      "time": "12-17 06:40",
+      "time_inferred": false,
+      "score": 2
+    },
+    {
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping",
+      "source": "MIT Tech Review",
+      "time": "12-16 21:30",
+      "time_inferred": false,
+      "score": 2
+    },
+    {
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "source": "TechCrunch",
+      "time": "12-17 09:25",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+      "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+      "source": "TechCrunch",
+      "time": "12-17 05:51",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "source": "TechCrunch",
+      "time": "12-17 04:48",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "source": "TechCrunch",
+      "time": "12-17 04:38",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
+      "url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
+      "summary": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
+      "source": "TechCrunch",
+      "time": "12-17 04:22",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+      "source": "ArsTechnica",
+      "time": "12-17 03:46",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "source": "ArsTechnica",
+      "time": "12-17 02:47",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "source": "ArsTechnica",
+      "time": "12-17 01:49",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "source": "TechCrunch",
+      "time": "12-17 01:39",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+      "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+      "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
+      "source": "TechCrunch",
+      "time": "12-17 01:17",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+      "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
+      "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
+      "source": "TechCrunch",
+      "time": "12-16 23:43",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.",
+      "source": "MIT Tech Review",
+      "time": "12-16 21:00",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "url": "https://www.qbitai.com/2026/12/517538.html",
+      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+      "source": "量子位",
+      "time": "12-16 17:43",
+      "time_inferred": false,
+      "score": 0
+    }
+  ],
+  "sourceReport": [
+    {
+      "source": "量子位",
+      "status": "ok",
+      "reason": null,
+      "count": 3
+    },
+    {
+      "source": "量子位",
+      "status": "ok",
+      "reason": null,
+      "count": 3
+    },
+    {
+      "source": "机器之心",
+      "status": "skipped",
+      "reason": "返回反爬 HTML 页面，无新闻内容",
+      "count": 0
+    },
+    {
+      "source": "36氪AI",
+      "status": "skipped",
+      "reason": "返回反爬 HTML 页面，无新闻内容",
+      "count": 0
+    },
+    {
+      "source": "TechCrunch",
+      "status": "ok",
+      "reason": null,
+      "count": 18
+    },
+    {
+      "source": "ArsTechnica",
+      "status": "ok",
+      "reason": null,
+      "count": 5
+    },
+    {
+      "source": "AI News",
+      "status": "skipped",
+      "reason": "HTTP 502",
+      "count": 0
+    },
+    {
+      "source": "MIT Tech Review",
+      "status": "ok",
+      "reason": null,
+      "count": 4
+    },
+    {
+      "source": "VentureBeat",
+      "status": "skipped",
+      "reason": "HTTP 429 限流",
+      "count": 0
+    },
+    {
+      "source": "Product Hunt",
+      "status": "ok",
+      "reason": null,
+      "count": 0
+    }
+  ]
+}

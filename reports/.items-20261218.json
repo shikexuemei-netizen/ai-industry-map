@@ -1,0 +1,379 @@
+{
+  "generatedAt": "2026-12-18 14:53",
+  "windowStart": "2026-12-17 14:53",
+  "windowEnd": "2026-12-18 14:53",
+  "hours": 24,
+  "picked": [
+    "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+    "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "Gemini Live 1 & Gemini Live Duplex 1",
+    "OpenAI reportedly delays smart speaker as it mulls potential business use",
+    "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+    "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+    "These 10 charts show what changed in AI in 2026",
+    "Mercor acknowledges customers paused projects after security incident",
+    "Nvidia’s board told to testify publicly about chip smuggling next year",
+    "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M"
+  ],
+  "items": [
+    {
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "summary": "国产算力生态迎来新变量",
+      "source": "量子位",
+      "time": "12-17 18:54",
+      "time_inferred": false,
+      "score": 10
+    },
+    {
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "source": "TechCrunch",
+      "time": "12-18 03:55",
+      "time_inferred": false,
+      "score": 9
+    },
+    {
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "source": "TechCrunch",
+      "time": "12-18 04:52",
+      "time_inferred": false,
+      "score": 8
+    },
+    {
+      "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+      "url": "https://www.qbitai.com/2026/12/517693.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-17 15:53",
+      "time_inferred": false,
+      "score": 8
+    },
+    {
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "source": "TechCrunch",
+      "time": "12-18 01:00",
+      "time_inferred": false,
+      "score": 7
+    },
+    {
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "summary": "Claude can also now live translate a conversation with another person",
+      "source": "TechCrunch",
+      "time": "12-18 02:00",
+      "time_inferred": false,
+      "score": 6
+    },
+    {
+      "title": "Gemini Live 1 & Gemini Live Duplex 1",
+      "url": "https://www.producthunt.com/products/google",
+      "summary": "Real-time AI that sees, listens and speaks simultaneously Discussion | Link",
+      "source": "Product Hunt",
+      "time": "12-17 15:15",
+      "time_inferred": false,
+      "score": 6
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "source": "TechCrunch",
+      "time": "12-18 09:32",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "summary": "OpenAI canceled plans to unveil the gadget this year.",
+      "source": "ArsTechnica",
+      "time": "12-18 05:45",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "source": "TechCrunch",
+      "time": "12-18 02:29",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+      "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+      "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
+      "source": "TechCrunch",
+      "time": "12-18 00:57",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "summary": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some",
+      "source": "MIT Tech Review",
+      "time": "12-17 21:10",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "url": "https://www.qbitai.com/2026/12/517829.html",
+      "summary": "跨本体跨任务零样本泛化",
+      "source": "量子位",
+      "time": "12-17 19:50",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to",
+      "source": "MIT Tech Review",
+      "time": "12-17 17:40",
+      "time_inferred": false,
+      "score": 5
+    },
+    {
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "source": "TechCrunch",
+      "time": "12-18 04:58",
+      "time_inferred": false,
+      "score": 4
+    },
+    {
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "source": "TechCrunch",
+      "time": "12-18 01:42",
+      "time_inferred": false,
+      "score": 4
+    },
+    {
+      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+      "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
+      "source": "ArsTechnica",
+      "time": "12-18 00:51",
+      "time_inferred": false,
+      "score": 4
+    },
+    {
+      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+      "url": "https://www.qbitai.com/2026/12/517786.html",
+      "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+      "source": "量子位",
+      "time": "12-17 18:00",
+      "time_inferred": false,
+      "score": 4
+    },
+    {
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "url": "https://www.qbitai.com/2026/12/517821.html",
+      "summary": "24小时AI自主科研系统，完全开源",
+      "source": "量子位",
+      "time": "12-17 19:48",
+      "time_inferred": false,
+      "score": 3
+    },
+    {
+      "title": "AIROB消费级四足机器人Brio首次公开亮相",
+      "url": "https://www.qbitai.com/2026/12/517780.html",
+      "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
+      "source": "量子位",
+      "time": "12-17 17:49",
+      "time_inferred": false,
+      "score": 3
+    },
+    {
+      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+      "url": "https://www.qbitai.com/2026/12/517765.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-17 17:34",
+      "time_inferred": false,
+      "score": 3
+    },
+    {
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "summary": "Venture capital's push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries [ ]",
+      "source": "TechCrunch",
+      "time": "12-18 03:30",
+      "time_inferred": false,
+      "score": 2
+    },
+    {
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "summary": "The same model powering Muse's voice interactions is now available to developers.",
+      "source": "TechCrunch",
+      "time": "12-18 02:00",
+      "time_inferred": false,
+      "score": 2
+    },
+    {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "source": "TechCrunch",
+      "time": "12-18 09:02",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "source": "TechCrunch",
+      "time": "12-18 06:16",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "source": "ArsTechnica",
+      "time": "12-18 03:18",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Google Finance lands on iPhone with a dedicated iOS app",
+      "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+      "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+      "source": "TechCrunch",
+      "time": "12-18 03:01",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "source": "TechCrunch",
+      "time": "12-18 02:09",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+      "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
+      "source": "TechCrunch",
+      "time": "12-18 01:30",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+      "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
+      "source": "ArsTechnica",
+      "time": "12-17 22:10",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Science Corp. is making a \"living\" brain implant",
+      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+      "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+      "source": "ArsTechnica",
+      "time": "12-17 21:00",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "summary": "Experts explain why open models don’t work quite like open source software.",
+      "source": "ArsTechnica",
+      "time": "12-17 20:00",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides",
+      "source": "MIT Tech Review",
+      "time": "12-17 19:00",
+      "time_inferred": false,
+      "score": 0
+    }
+  ],
+  "sourceReport": [
+    {
+      "source": "量子位",
+      "status": "ok",
+      "reason": null,
+      "count": 6
+    },
+    {
+      "source": "量子位",
+      "status": "ok",
+      "reason": null,
+      "count": 1
+    },
+    {
+      "source": "机器之心",
+      "status": "skipped",
+      "reason": "返回反爬 HTML 页面，无新闻内容",
+      "count": 0
+    },
+    {
+      "source": "36氪AI",
+      "status": "skipped",
+      "reason": "返回反爬 HTML 页面，无新闻内容",
+      "count": 0
+    },
+    {
+      "source": "TechCrunch",
+      "status": "ok",
+      "reason": null,
+      "count": 16
+    },
+    {
+      "source": "ArsTechnica",
+      "status": "ok",
+      "reason": null,
+      "count": 6
+    },
+    {
+      "source": "AI News",
+      "status": "skipped",
+      "reason": "HTTP 502",
+      "count": 0
+    },
+    {
+      "source": "MIT Tech Review",
+      "status": "ok",
+      "reason": null,
+      "count": 3
+    },
+    {
+      "source": "VentureBeat",
+      "status": "skipped",
+      "reason": "HTTP 429 限流",
+      "count": 0
+    },
+    {
+      "source": "Product Hunt",
+      "status": "ok",
+      "reason": null,
+      "count": 1
+    }
+  ]
+}

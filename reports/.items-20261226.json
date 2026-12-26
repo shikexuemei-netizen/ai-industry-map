@@ -1,0 +1,176 @@
+{
+  "generatedAt": "2026-12-26 15:31",
+  "windowStart": "2026-12-25 15:31",
+  "windowEnd": "2026-12-26 15:31",
+  "hours": 24,
+  "picked": [
+    "Claude被发现偷删训练数据！A社也承认了",
+    "2026 was the year AI pace-quitting became a thing",
+    "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+    "Tiny trackers are unlocking the lives of insects",
+    "千次才5元！DeepSeek开放图片搜索API"
+  ],
+  "items": [
+    {
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "url": "https://www.qbitai.com/2026/12/519593.html",
+      "summary": "Claude此前就被质疑故意搞砸AI研究",
+      "source": "量子位",
+      "time": "12-26 09:57",
+      "time_inferred": false,
+      "score": 9
+    },
+    {
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "summary": "支持以文搜图、以图搜图及局部区域搜索。",
+      "source": "量子位",
+      "time": "12-26 14:14",
+      "time_inferred": false,
+      "score": 8
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "source": "TechCrunch",
+      "time": "12-26 07:25",
+      "time_inferred": false,
+      "score": 8
+    },
+    {
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-25 15:33",
+      "time_inferred": false,
+      "score": 6
+    },
+    {
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "url": "https://www.qbitai.com/2026/12/519644.html",
+      "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "source": "量子位",
+      "time": "12-26 14:25",
+      "time_inferred": false,
+      "score": 4
+    },
+    {
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-25 16:31",
+      "time_inferred": false,
+      "score": 3
+    },
+    {
+      "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+      "url": "https://www.qbitai.com/2026/12/519693.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-26 15:27",
+      "time_inferred": false,
+      "score": 2
+    },
+    {
+      "title": "OpenAI要办学校了，年薪270万招六边形校长",
+      "url": "https://www.qbitai.com/2026/12/519708.html",
+      "summary": "",
+      "source": "量子位",
+      "time": "12-26 15:30",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/519504.html",
+      "summary": "产业AI走向去中心化",
+      "source": "量子位",
+      "time": "12-26 09:41",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "summary": "This holiday season, give the gift of repairability.",
+      "source": "ArsTechnica",
+      "time": "12-25 19:00",
+      "time_inferred": false,
+      "score": 0
+    },
+    {
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,",
+      "source": "MIT Tech Review",
+      "time": "12-25 18:00",
+      "time_inferred": false,
+      "score": 0
+    }
+  ],
+  "sourceReport": [
+    {
+      "source": "量子位",
+      "status": "ok",
+      "reason": null,
+      "count": 5
+    },
+    {
+      "source": "量子位",
+      "status": "ok",
+      "reason": null,
+      "count": 3
+    },
+    {
+      "source": "机器之心",
+      "status": "skipped",
+      "reason": "返回反爬 HTML 页面，无新闻内容",
+      "count": 0
+    },
+    {
+      "source": "36氪AI",
+      "status": "skipped",
+      "reason": "返回反爬 HTML 页面，无新闻内容",
+      "count": 0
+    },
+    {
+      "source": "TechCrunch",
+      "status": "ok",
+      "reason": null,
+      "count": 1
+    },
+    {
+      "source": "ArsTechnica",
+      "status": "ok",
+      "reason": null,
+      "count": 1
+    },
+    {
+      "source": "AI News",
+      "status": "skipped",
+      "reason": "HTTP 502",
+      "count": 0
+    },
+    {
+      "source": "MIT Tech Review",
+      "status": "ok",
+      "reason": null,
+      "count": 1
+    },
+    {
+      "source": "VentureBeat",
+      "status": "skipped",
+      "reason": "HTTP 429 限流",
+      "count": 0
+    },
+    {
+      "source": "Product Hunt",
+      "status": "ok",
+      "reason": null,
+      "count": 0
+    }
+  ]
+}
